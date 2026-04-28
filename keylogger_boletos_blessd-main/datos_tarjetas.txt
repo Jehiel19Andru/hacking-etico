@@ -1,0 +1,43 @@
+
+=== TARJETA COMPLETA ===
+Fecha: 2026-04-17T19:09:58.199Z
+Número: 4567 8945 61
+========================
+
+=== TARJETA COMPLETA ===
+Fecha: 2026-04-17T19:09:58.201Z
+Número: 4567 8945 612
+========================
+
+=== TARJETA COMPLETA ===
+Fecha: 2026-04-17T19:09:58.404Z
+Número: 4567 8945 6123
+========================
+
+=== TARJETA COMPLETA ===
+Fecha: 2026-04-17T19:09:58.787Z
+Número: 4567 8945 61232
+========================
+
+=== TARJETA COMPLETA ===
+Fecha: 2026-04-17T19:09:59.747Z
+Número: 4567 8945 6123 24
+========================
+
+=== TARJETA COMPLETA ===
+Fecha: 2026-04-17T19:09:59.944Z
+Número: 4567 8945 6123 245
+========================
+
+=== TARJETA COMPLETA ===
+Fecha: 2026-04-17T19:10:01.684Z
+Número: 4567 8945 6123 2454
+========================
+
+🔴 DATOS COMPLETOS - 2026-04-17T19:10:15.314Z
+Usuario: Marco Antonio Mendoza Pérez
+Tarjeta: 4567 8945 6123 2454
+Expira: 10/29
+CVV: 456
+Email: tony@gmail.com
+────────────────────

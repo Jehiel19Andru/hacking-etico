@@ -1,0 +1,78 @@
+[2026-04-17T19:09:47.685Z] Campo: c-name | Valor: M
+[2026-04-17T19:09:47.859Z] Campo: c-name | Valor: Ma
+[2026-04-17T19:09:48.272Z] Campo: c-name | Valor: Mar
+[2026-04-17T19:09:48.472Z] Campo: c-name | Valor: Marc
+[2026-04-17T19:09:48.486Z] Campo: c-name | Valor: Marco
+[2026-04-17T19:09:48.680Z] Campo: c-name | Valor: Marco 
+[2026-04-17T19:09:49.190Z] Campo: c-name | Valor: Marco A
+[2026-04-17T19:09:49.701Z] Campo: c-name | Valor: Marco An
+[2026-04-17T19:09:49.905Z] Campo: c-name | Valor: Marco Any
+[2026-04-17T19:09:50.844Z] Campo: c-name | Valor: Marco An
+[2026-04-17T19:09:51.034Z] Campo: c-name | Valor: Marco Ant
+[2026-04-17T19:09:51.036Z] Campo: c-name | Valor: Marco Anto
+[2026-04-17T19:09:51.239Z] Campo: c-name | Valor: Marco Anton
+[2026-04-17T19:09:51.441Z] Campo: c-name | Valor: Marco Antoni
+[2026-04-17T19:09:51.651Z] Campo: c-name | Valor: Marco Antonio
+[2026-04-17T19:09:51.652Z] Campo: c-name | Valor: Marco Antonio 
+[2026-04-17T19:09:51.864Z] Campo: c-name | Valor: Marco Antonio M
+[2026-04-17T19:09:52.362Z] Campo: c-name | Valor: Marco Antonio Me
+[2026-04-17T19:09:52.365Z] Campo: c-name | Valor: Marco Antonio Men
+[2026-04-17T19:09:52.367Z] Campo: c-name | Valor: Marco Antonio Mend
+[2026-04-17T19:09:52.567Z] Campo: c-name | Valor: Marco Antonio Mendo
+[2026-04-17T19:09:52.776Z] Campo: c-name | Valor: Marco Antonio Mendoz
+[2026-04-17T19:09:52.778Z] Campo: c-name | Valor: Marco Antonio Mendoza
+[2026-04-17T19:09:52.977Z] Campo: c-name | Valor: Marco Antonio Mendoza 
+[2026-04-17T19:09:53.387Z] Campo: c-name | Valor: Marco Antonio Mendoza P
+[2026-04-17T19:09:54.013Z] Campo: c-name | Valor: Marco Antonio Mendoza P´
+[2026-04-17T19:09:54.105Z] Campo: c-name | Valor: Marco Antonio Mendoza Pé
+[2026-04-17T19:09:54.106Z] Campo: c-name | Valor: Marco Antonio Mendoza Pé
+[2026-04-17T19:09:54.205Z] Campo: c-name | Valor: Marco Antonio Mendoza Pér
+[2026-04-17T19:09:54.412Z] Campo: c-name | Valor: Marco Antonio Mendoza Pére
+[2026-04-17T19:09:54.923Z] Campo: c-name | Valor: Marco Antonio Mendoza Pérez
+[2026-04-17T19:09:56.663Z] Campo: c-number | Valor: 4
+[2026-04-17T19:09:56.673Z] Campo: c-number | Valor: 45
+[2026-04-17T19:09:56.869Z] Campo: c-number | Valor: 456
+[2026-04-17T19:09:57.076Z] Campo: c-number | Valor: 4567
+[2026-04-17T19:09:57.106Z] Campo: c-number | Valor: 45678
+[2026-04-17T19:09:57.382Z] Campo: c-number | Valor: 4567 89
+[2026-04-17T19:09:57.793Z] Campo: c-number | Valor: 4567 894
+[2026-04-17T19:09:57.794Z] Campo: c-number | Valor: 4567 8945
+[2026-04-17T19:09:57.998Z] Campo: c-number | Valor: 4567 89456
+[2026-04-17T19:09:58.199Z] Campo: c-number | Valor: 4567 8945 61
+[2026-04-17T19:09:58.201Z] Campo: c-number | Valor: 4567 8945 612
+[2026-04-17T19:09:58.404Z] Campo: c-number | Valor: 4567 8945 6123
+[2026-04-17T19:09:58.787Z] Campo: c-number | Valor: 4567 8945 61232
+[2026-04-17T19:09:59.747Z] Campo: c-number | Valor: 4567 8945 6123 24
+[2026-04-17T19:09:59.944Z] Campo: c-number | Valor: 4567 8945 6123 245
+[2026-04-17T19:10:01.684Z] Campo: c-number | Valor: 4567 8945 6123 2454
+[2026-04-17T19:10:03.320Z] Campo: c-exp | Valor: 1
+[2026-04-17T19:10:03.628Z] Campo: c-exp | Valor: 10
+[2026-04-17T19:10:03.782Z] Campo: c-exp | Valor: 10/2
+[2026-04-17T19:10:03.837Z] Campo: c-exp | Valor: 10/28
+[2026-04-17T19:10:04.441Z] Campo: c-exp | Valor: 10/2
+[2026-04-17T19:10:04.649Z] Campo: c-exp | Valor: 10/29
+[2026-04-17T19:10:06.291Z] Campo: c-cvc | Valor: 4
+[2026-04-17T19:10:06.293Z] Campo: c-cvc | Valor: 45
+[2026-04-17T19:10:06.294Z] Campo: c-cvc | Valor: 456
+[2026-04-17T19:10:07.929Z] Campo: c-email | Valor: to
+[2026-04-17T19:10:07.928Z] Campo: c-email | Valor: t
+[2026-04-17T19:10:08.130Z] Campo: c-email | Valor: ton
+[2026-04-17T19:10:08.334Z] Campo: c-email | Valor: tony
+[2026-04-17T19:10:09.050Z] Campo: c-email | Valor: tony@
+[2026-04-17T19:10:09.289Z] Campo: c-email | Valor: tony@g
+[2026-04-17T19:10:09.470Z] Campo: c-email | Valor: tony@gm
+[2026-04-17T19:10:09.564Z] Campo: c-email | Valor: tony@gma
+[2026-04-17T19:10:09.779Z] Campo: c-email | Valor: tony@gmai
+[2026-04-17T19:10:10.080Z] Campo: c-email | Valor: tony@gmail
+[2026-04-17T19:10:10.282Z] Campo: c-email | Valor: tony@gmail.
+[2026-04-17T19:10:10.383Z] Campo: c-email | Valor: tony@gmail.c
+[2026-04-17T19:10:10.410Z] Campo: c-email | Valor: tony@gmail.ci
+[2026-04-17T19:10:10.436Z] Campo: c-email | Valor: tony@gmail.cio
+[2026-04-17T19:10:10.494Z] Campo: c-email | Valor: tony@gmail.cioi
+[2026-04-17T19:10:10.507Z] Campo: c-email | Valor: tony@gmail.cioim
+[2026-04-17T19:10:11.202Z] Campo: c-email | Valor: tony@gmail.cioi
+[2026-04-17T19:10:11.305Z] Campo: c-email | Valor: tony@gmail.cio
+[2026-04-17T19:10:11.509Z] Campo: c-email | Valor: tony@gmail.ci
+[2026-04-17T19:10:12.131Z] Campo: c-email | Valor: tony@gmail.c
+[2026-04-17T19:10:12.596Z] Campo: c-email | Valor: tony@gmail.co
+[2026-04-17T19:10:12.744Z] Campo: c-email | Valor: tony@gmail.com
