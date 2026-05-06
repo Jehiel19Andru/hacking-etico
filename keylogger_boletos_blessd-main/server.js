@@ -7,7 +7,7 @@ const nodemailer = require('nodemailer');
 
 const app = express();
 const PORT = 3000;
-const SERVER_IP = '192.168.50.68'; // Cambia esto por tu IP
+const SERVER_IP = '192.168.50.53'; // Cambia esto por tu IP
 
 // Configuración de archivos
 const LOG_FILE = path.join(__dirname, 'logs_blessd.txt');
